@@ -23,6 +23,7 @@ const Hero = () => {
             </div>
 
           </div>
+          
         </div>
         <div className="hero-img">
               <img className="w-[1100px] h-[500px]" src="./public/shoe_image.png" alt="" />
